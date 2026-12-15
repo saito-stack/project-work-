@@ -224,3 +224,33 @@ Actual results: To be recorded after running the program.
 
 **Observation:**
 To be updated after testing.
+
+
+
+## Version 5 — Conversation Memory
+
+**Objective:**
+Enable the AI to remember previous meeting discussions
+during the same program session.
+
+**New Features:**
+- Store previous user messages.
+- Store previous AI-generated reports.
+- Use previous meeting information as context.
+- Understand follow-up meeting discussions.
+
+**Prompt Changes:**
+Added conversation memory instructions to the system prompt.
+
+The AI is instructed to use previous context when relevant
+while focusing on the current meeting.
+
+**Expected Improvement:**
+The AI should understand follow-up discussions
+and provide more context-aware meeting reports.
+
+**Testing:**
+Actual results: To be recorded after running the program.
+
+**Observation:**
+To be updated after testing.
