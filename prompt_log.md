@@ -254,3 +254,34 @@ Actual results: To be recorded after running the program.
 
 **Observation:**
 To be updated after testing.
+
+
+## Version 6 — Gradio Web Interface
+
+**Objective:**
+Create a user-friendly web interface for the AI Meeting Notes Generator.
+
+**New Features:**
+- Meeting notes input textbox.
+- Summary length selection.
+- Language selection.
+- Tone selection.
+- Generate Meeting Report button.
+- Structured JSON report output.
+- Session-based conversation memory.
+- Clear conversation memory button.
+
+**Implementation:**
+Used Gradio to build the web interface.
+Integrated the existing Groq API and Pydantic validation.
+
+**Expected Improvement:**
+Users can generate meeting reports through a browser
+instead of interacting directly with the Python terminal.
+
+**Testing:**
+Actual results: To be recorded after running the application.
+
+**Observation:**
+To be updated after testing.
+
