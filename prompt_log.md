@@ -197,3 +197,30 @@ that Python can process automatically.
 
 To be recorded after running and testing
 the Version 3 implementation.
+
+
+## Version 4 — User Customization
+
+**Objective:**
+Allow users to customize AI-generated meeting reports.
+
+**New Features:**
+- Short or Detailed summaries.
+- English or Nepali language.
+- Professional or Simple tone.
+
+**Prompt Changes:**
+Added user preference instructions to the system prompt.
+
+The AI now receives the selected summary length,
+language, and tone before analyzing meeting notes.
+
+**Expected Improvement:**
+Meeting reports should follow the user's selected
+preferences instead of always using the same format.
+
+**Testing:**
+Actual results: To be recorded after running the program.
+
+**Observation:**
+To be updated after testing.
