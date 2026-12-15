@@ -285,3 +285,30 @@ Actual results: To be recorded after running the application.
 **Observation:**
 To be updated after testing.
 
+
+## Version 7 — Application Testing and Improvement
+
+**Objective:**
+Test the complete AI Meeting Notes Generator.
+
+**Testing Areas:**
+- Gradio interface.
+- Meeting report generation.
+- User preferences.
+- Conversation memory.
+- Empty input handling.
+- Missing information handling.
+
+**Bug Identified:**
+The Clear Conversation Memory button cleared
+conversation history but did not clear the displayed report.
+
+**Bug Fix:**
+Updated the clear_memory function to clear
+conversation history and the displayed report.
+
+**Testing Results:**
+To be recorded after completing all tests.
+
+**Observation:**
+To be updated after testing.

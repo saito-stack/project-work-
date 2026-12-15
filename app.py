@@ -153,7 +153,7 @@ def generate_report(notes, summary_length, language, tone, history):
 
 def clear_memory():
 
-    return [], "Conversation memory cleared."
+    return [], None, "Conversation memory cleared."
 
 
 # -----------------------------
@@ -239,13 +239,14 @@ with gr.Blocks(title="AI Meeting Notes Generator") as demo:
     )
 
     clear_button.click(
-        fn=clear_memory,
-        inputs=[],
-        outputs=[
-            conversation_memory,
-            status_output
-        ]
-    )
+    fn=clear_memory,
+    inputs=[],
+    outputs=[
+        conversation_memory,
+        report_output,
+        status_output
+    ]
+)
 
 
 # -----------------------------
